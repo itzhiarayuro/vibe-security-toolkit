@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Evaluación pasiva de seguridad — inscolsst.com</title>
+  <style>
+    :root{--ink:#18212f;--muted:#5d6b7d;--line:#dce3eb;--paper:#fff;--bg:#f4f7fa;--good:#16794b;--low:#946200;--info:#2463a7;--accent:#6d3ee8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}main{max-width:980px;margin:auto;padding:48px 22px 80px}.hero,.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 30px #1b2d4510}.hero{padding:38px;margin-bottom:20px;border-top:6px solid var(--accent)}h1{font-size:2.1rem;line-height:1.15;margin:.25rem 0 1rem}h2{margin:0 0 1rem;font-size:1.35rem}h3{margin:.2rem 0 .5rem}p{margin:.5rem 0 1rem}.meta,.muted{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}.metric{padding:18px;border:1px solid var(--line);border-radius:12px}.metric b{display:block;font-size:1.55rem}.card{padding:28px;margin-top:20px}.finding{padding:20px 0;border-top:1px solid var(--line)}.finding:first-of-type{border-top:0}.badge{display:inline-block;border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}.low{background:#fff0c7;color:var(--low)}.info{background:#e7f1ff;color:var(--info)}.good{background:#dcf5e8;color:var(--good)}code{background:#eef2f6;border-radius:5px;padding:2px 6px;overflow-wrap:anywhere}pre{white-space:pre-wrap;background:#101827;color:#d9e2ef;border-radius:10px;padding:15px;overflow:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid var(--line)}th{font-size:.85rem;color:var(--muted)}ul{padding-left:1.25rem}.callout{border-left:4px solid var(--info);padding:12px 16px;background:#edf6ff}.foot{font-size:.86rem;color:var(--muted);margin-top:24px}@media(max-width:700px){.grid{grid-template-columns:1fr}.hero,.card{padding:22px}table{font-size:.9rem}}
+  </style>
+</head>
+<body><main>
+  <section class="hero">
+    <div class="meta">INFORME DE EVALUACIÓN PASIVA · 5 DE NOVIEMBRE DE 2026</div>
+    <h1>Seguridad pública de inscolsst.com</h1>
+    <p>Revisión no destructiva de la página principal, sus cabeceras HTTP, redirección a HTTPS y configuración TLS observable. No se intentó explotar el sitio.</p>
+    <div class="grid">
+      <div class="metric"><span class="muted">Riesgo observado</span><b style="color:var(--good)">Bajo</b><span>alcance limitado</span></div>
+      <div class="metric"><span class="muted">Score del toolkit</span><b>5/100</b><span>heurístico, no CVSS</span></div>
+      <div class="metric"><span class="muted">Vulnerabilidades confirmadas</span><b>0</b><span>3 mejoras + 1 dato informativo</span></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Resumen ejecutivo</h2>
+    <p>La postura visible de la página principal es buena para el alcance evaluado. El sitio fuerza HTTPS, presenta un certificado válido, bloquea framing externo y entrega CSP, HSTS, protección contra MIME sniffing, política de referrer y restricciones de APIs del navegador.</p>
+    <p>No se confirmó una vulnerabilidad explotable. Se identificaron oportunidades de endurecimiento: eliminar <code>'unsafe-inline'</code> de la CSP, ampliar HSTS a subdominios y habilitar TLS 1.3 cuando la plataforma lo permita. La exposición genérica de <code>Server: Apache</code> es meramente informativa.</p>
+    <div class="callout"><strong>Interpretación:</strong> “riesgo bajo” describe únicamente la configuración pública observada. No demuestra que formularios, pagos, campus, APIs, cuentas o infraestructura interna estén libres de vulnerabilidades.</div>
+  </section>
+
+  <section class="card">
+    <h2>Hallazgos y mejoras</h2>
+    <article class="finding">
+      <span class="badge low">Baja · endurecimiento</span>
+      <h3>F-01 — La CSP permite estilos y scripts inline</h3>
+      <p><strong>Evidencia:</strong> <code>script-src 'self' 'unsafe-inline'</code> y <code>style-src 'self' 'unsafe-inline'</code>.</p>
+      <p><strong>Impacto:</strong> <code>'unsafe-inline'</code> reduce la capacidad de CSP para contener una futura inyección de contenido. Por sí solo no prueba XSS y durante esta revisión no se inyectaron payloads.</p>
+      <p><strong>Recomendación:</strong> migrar scripts inline a archivos propios o usar nonces/hashes; retirar primero <code>'unsafe-inline'</code> de <code>script-src</code>. Mantener <code>object-src 'none'</code>, <code>base-uri 'self'</code> y <code>frame-ancestors 'self'</code>.</p>
+    </article>
+    <article class="finding">
+      <span class="badge low">Baja · endurecimiento</span>
+      <h3>F-02 — HSTS no cubre explícitamente subdominios</h3>
+      <p><strong>Evidencia:</strong> <code>Strict-Transport-Security: max-age=31536000</code>.</p>
+      <p><strong>Impacto:</strong> la política protege el dominio visitado, pero no hereda protección a todos los subdominios. Agregarla sin inventariarlos podría romper servicios que aún dependan de HTTP.</p>
+      <p><strong>Recomendación:</strong> después de validar todos los subdominios, considerar <code>max-age=31536000; includeSubDomains</code> y evaluar preload de forma separada.</p>
+    </article>
+    <article class="finding">
+      <span class="badge low">Baja · modernización</span>
+      <h3>F-03 — TLS 1.3 no fue negociado</h3>
+      <p><strong>Evidencia:</strong> TLS 1.2 negoció <code>ECDHE-RSA-AES256-GCM-SHA384</code>; el intento explícito de TLS 1.3 recibió una alerta de versión de protocolo.</p>
+      <p><strong>Impacto:</strong> TLS 1.2 con la suite observada sigue siendo una configuración criptográfica sólida; TLS 1.3 aportaría simplificación, rendimiento y protocolos modernos.</p>
+      <p><strong>Recomendación:</strong> habilitar TLS 1.3 en Apache/proxy si el hosting lo permite, sin retirar TLS 1.2 mientras sea necesario para compatibilidad.</p>
+    </article>
+    <article class="finding">
+      <span class="badge info">Informativo</span>
+      <h3>F-04 — Divulgación genérica del servidor</h3>
+      <p><strong>Evidencia:</strong> <code>Server: Apache</code>.</p>
+      <p><strong>Impacto:</strong> revela la familia del servidor, pero no versión ni módulos. Tiene valor limitado para un atacante y no constituye por sí sola una vulnerabilidad.</p>
+      <p><strong>Recomendación:</strong> suprimir el header si la plataforma lo permite; priorizar parcheo y configuración segura por encima de la ofuscación.</p>
+    </article>
+  </section>
+
+  <section class="card">
+    <h2>Controles observados</h2>
+    <table><thead><tr><th>Control</th><th>Resultado</th><th>Evidencia resumida</th></tr></thead><tbody>
+      <tr><td>HTTPS</td><td><span class="badge good">Correcto</span></td><td>HTTP redirige 301 a HTTPS.</td></tr>
+      <tr><td>Certificado</td><td><span class="badge good">Válido al observar</span></td><td>Let's Encrypt; SAN incluye <code>inscolsst.com</code>; vigencia 11-oct-2026 a 9-ene-2027.</td></tr>
+      <tr><td>Clickjacking</td><td><span class="badge good">Protegido</span></td><td><code>X-Frame-Options: SAMEORIGIN</code> y <code>frame-ancestors 'self'</code>.</td></tr>
+      <tr><td>MIME sniffing</td><td><span class="badge good">Protegido</span></td><td><code>X-Content-Type-Options: nosniff</code>.</td></tr>
+      <tr><td>Referrer</td><td><span class="badge good">Protegido</span></td><td><code>strict-origin-when-cross-origin</code>.</td></tr>
+      <tr><td>Permisos</td><td><span class="badge good">Restringidos</span></td><td>Cámara, micrófono, ubicación, USB y sensores deshabilitados.</td></tr>
+      <tr><td>CORS</td><td><span class="badge good">Sin wildcard observado</span></td><td>No apareció <code>Access-Control-Allow-Origin: *</code> en la página principal.</td></tr>
+      <tr><td>Cookies</td><td><span class="badge info">No evaluables</span></td><td>La respuesta observada no estableció cookies.</td></tr>
+    </tbody></table>
+  </section>
+
+  <section class="card">
+    <h2>Metodología, alcance y evidencia</h2>
+    <ul>
+      <li>Una petición GET mediante <code>header_analyzer.py</code> del Vibe Security Toolkit.</li>
+      <li>Verificación pasiva de la redirección HTTP→HTTPS y descarga de la página pública.</li>
+      <li>Inspección del certificado y negociación explícita de TLS 1.2/1.3.</li>
+      <li>Revisión estática de referencias, formulario de búsqueda y scripts de la página principal.</li>
+    </ul>
+    <p><strong>Fuera de alcance:</strong> fuzzing, autenticación, fuerza bruta, escaneo de puertos, explotación, APIs no enlazadas, paneles, campus externo, flujo de pagos, formularios internos, dependencias del servidor y código privado.</p>
+    <p><strong>Evidencia local:</strong> <code>header_analysis.json</code>, <code>response-headers.txt</code>, <code>tls-certificate.txt</code>, <code>dns-addresses.txt</code> y la captura <code>homepage.html</code>, todos en este mismo directorio.</p>
+    <p><strong>Momento de observación:</strong> 5 de noviembre de 2026, aproximadamente 11:33 COT (16:33 UTC). Los resultados pueden cambiar después de esa fecha.</p>
+  </section>
+
+  <section class="card">
+    <h2>Limitaciones del score</h2>
+    <p>El 5/100 es una suma propia del toolkit: asigna puntos por cabeceras ausentes y divulgación de tecnología. No es CVSS, no mide seguridad de aplicación y originalmente trata una cabecera presente como válida sin evaluar toda su calidad. Por eso este informe revisa manualmente la CSP y HSTS.</p>
+  </section>
+  <p class="foot">Informe defensivo generado localmente. Los hallazgos describen evidencia pública y no autorizan pruebas intrusivas.</p>
+</main></body></html>

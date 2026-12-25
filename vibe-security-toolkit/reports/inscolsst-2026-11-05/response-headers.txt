@@ -1,0 +1,18 @@
+HTTP/2 200 
+x-content-type-options: nosniff
+referrer-policy: strict-origin-when-cross-origin
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000
+permissions-policy: camera=(), microphone=(), geolocation=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()
+content-security-policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; frame-ancestors 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+last-modified: Thu, 05 Nov 2026 00:26:02 GMT
+etag: "64e1663-4eea-65f7c8a59fa80"
+accept-ranges: bytes
+content-length: 20202
+cache-control: max-age=0
+expires: Thu, 05 Nov 2026 16:33:31 GMT
+vary: Accept-Encoding
+content-type: text/html; charset=UTF-8
+date: Thu, 05 Nov 2026 16:33:31 GMT
+server: Apache
+

@@ -1,0 +1,93 @@
+{
+  "url": "https://omnivias-gilt.vercel.app/login",
+  "timestamp": "2026-10-28T13:12:51.969527",
+  "status_code": 200,
+  "error": null,
+  "missing_security_headers": [
+    {
+      "header": "Content-Security-Policy",
+      "description": "Content Security Policy (CSP)",
+      "severity": "HIGH",
+      "recommendation": "Configurar CSP restrictiva para prevenir XSS",
+      "cwe": "CWE-693"
+    },
+    {
+      "header": "X-Frame-Options",
+      "description": "Protección contra Clickjacking",
+      "severity": "MEDIUM",
+      "recommendation": "Añadir: X-Frame-Options: DENY o SAMEORIGIN",
+      "cwe": "CWE-1021"
+    },
+    {
+      "header": "X-Content-Type-Options",
+      "description": "Prevención de MIME sniffing",
+      "severity": "LOW",
+      "recommendation": "Añadir: X-Content-Type-Options: nosniff",
+      "cwe": "CWE-430"
+    },
+    {
+      "header": "Referrer-Policy",
+      "description": "Control de información de referrer",
+      "severity": "LOW",
+      "recommendation": "Añadir: Referrer-Policy: strict-origin-when-cross-origin",
+      "cwe": "CWE-200"
+    },
+    {
+      "header": "Permissions-Policy",
+      "description": "Control de permisos del navegador",
+      "severity": "LOW",
+      "recommendation": "Configurar Permissions-Policy para limitar APIs del navegador",
+      "cwe": "CWE-693"
+    }
+  ],
+  "present_security_headers": [
+    {
+      "header": "Strict-Transport-Security",
+      "value": "max-age=63072000; includeSubDomains; preload",
+      "description": "HTTP Strict Transport Security (HSTS)"
+    },
+    {
+      "header": "Cache-Control",
+      "value": "public, max-age=0, must-revalidate",
+      "description": "Control de caché para datos sensibles"
+    }
+  ],
+  "disclosure_headers": [
+    {
+      "header": "Server",
+      "value": "Vercel",
+      "issue": "Versión del servidor expuesta",
+      "recommendation": "Eliminar o ofuscar el header 'Server'"
+    }
+  ],
+  "cors_issues": [
+    {
+      "header": "Access-Control-Allow-Origin",
+      "value": "*",
+      "severity": "MEDIUM",
+      "issue": "CORS wildcard permite peticiones desde cualquier origen",
+      "recommendation": "Especificar dominios permitidos explícitamente",
+      "cwe": "CWE-942"
+    }
+  ],
+  "cookie_issues": [],
+  "raw_headers": {
+    "Accept-Ranges": "bytes",
+    "Access-Control-Allow-Origin": "*",
+    "Age": "579738",
+    "Cache-Control": "public, max-age=0, must-revalidate",
+    "Content-Disposition": "inline; filename=\"index.html\"",
+    "Content-Length": "1233",
+    "Content-Type": "text/html; charset=utf-8",
+    "Date": "Wed, 28 Oct 2026 18:12:52 GMT",
+    "Etag": "\"0b69bac90d760ef91958e1d93bae3d0f\"",
+    "Last-Modified": "Thu, 22 Oct 2026 01:10:34 GMT",
+    "Server": "Vercel",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload",
+    "X-Vercel-Cache": "HIT",
+    "X-Vercel-Id": "iad1::rpwpz-1793211172424-b19061edd57e",
+    "Connection": "close"
+  },
+  "risk_score": 45,
+  "risk_level": "MEDIUM"
+}

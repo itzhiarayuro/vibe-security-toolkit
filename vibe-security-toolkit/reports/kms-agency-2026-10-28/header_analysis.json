@@ -1,0 +1,77 @@
+{
+  "url": "https://kms-agency.com/",
+  "timestamp": "2026-10-28T14:06:50.188747",
+  "status_code": 200,
+  "error": null,
+  "missing_security_headers": [
+    {
+      "header": "Content-Security-Policy",
+      "description": "Content Security Policy (CSP)",
+      "severity": "HIGH",
+      "recommendation": "Configurar CSP restrictiva para prevenir XSS",
+      "cwe": "CWE-693"
+    },
+    {
+      "header": "X-Frame-Options",
+      "description": "Protección contra Clickjacking",
+      "severity": "MEDIUM",
+      "recommendation": "Añadir: X-Frame-Options: DENY o SAMEORIGIN",
+      "cwe": "CWE-1021"
+    },
+    {
+      "header": "Permissions-Policy",
+      "description": "Control de permisos del navegador",
+      "severity": "LOW",
+      "recommendation": "Configurar Permissions-Policy para limitar APIs del navegador",
+      "cwe": "CWE-693"
+    }
+  ],
+  "present_security_headers": [
+    {
+      "header": "Strict-Transport-Security",
+      "value": "max-age=31536000; includeSubDomains",
+      "description": "HTTP Strict Transport Security (HSTS)"
+    },
+    {
+      "header": "X-Content-Type-Options",
+      "value": "nosniff",
+      "description": "Prevención de MIME sniffing"
+    },
+    {
+      "header": "Referrer-Policy",
+      "value": "strict-origin-when-cross-origin",
+      "description": "Control de información de referrer"
+    },
+    {
+      "header": "Cache-Control",
+      "value": "no-cache, must-revalidate, max-age=0",
+      "description": "Control de caché para datos sensibles"
+    }
+  ],
+  "disclosure_headers": [
+    {
+      "header": "Server",
+      "value": "cloudflare",
+      "issue": "Versión del servidor expuesta",
+      "recommendation": "Eliminar o ofuscar el header 'Server'"
+    }
+  ],
+  "cors_issues": [],
+  "cookie_issues": [],
+  "raw_headers": {
+    "Date": "Wed, 28 Oct 2026 19:06:51 GMT",
+    "Content-Type": "text/html; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "Cache-Control": "no-cache, must-revalidate, max-age=0",
+    "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Content-Type-Options": "nosniff",
+    "x-deployment-id": "psr2.37d4343f-58ea-4851-97d2-5769c415a600.1793819210.hHfEvq4mTbugzycK3TPAUATTlOBY8nhJQZvSMhfkm1U",
+    "set-cookie": "__cf_bm=8XvvlMlAbyFrWfeNVtdooJLUAJqYahvDwfk7t0h4tsA-1793214410.4194102-1.0.1.1-toZA.U8GEhJgn5GpPa7XxeAFnEOb46wgJwLL4KXCCBwES7oz1FIQLv5vgFX3dFCEoM6kSSwM2v3OXKprwi_wlzDv64psBK23x0I2x5oIMSLEZkuAFjs7R9A_rIKNu59_; HttpOnly; SameSite=None; Secure; Path=/; Domain=kms-agency.com; Expires=Wed, 28 Oct 2026 19:36:51 GMT",
+    "Server": "cloudflare",
+    "CF-RAY": "a51c38511a85441c-BOG"
+  },
+  "risk_score": 31,
+  "risk_level": "MEDIUM"
+}

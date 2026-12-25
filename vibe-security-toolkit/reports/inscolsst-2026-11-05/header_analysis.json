@@ -1,0 +1,76 @@
+{
+  "url": "https://inscolsst.com/",
+  "timestamp": "2026-11-05T11:33:28.670651",
+  "status_code": 200,
+  "error": null,
+  "missing_security_headers": [],
+  "present_security_headers": [
+    {
+      "header": "Strict-Transport-Security",
+      "value": "max-age=31536000",
+      "description": "HTTP Strict Transport Security (HSTS)"
+    },
+    {
+      "header": "Content-Security-Policy",
+      "value": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; frame-ancestors 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+      "description": "Content Security Policy (CSP)"
+    },
+    {
+      "header": "X-Frame-Options",
+      "value": "SAMEORIGIN",
+      "description": "Protección contra Clickjacking"
+    },
+    {
+      "header": "X-Content-Type-Options",
+      "value": "nosniff",
+      "description": "Prevención de MIME sniffing"
+    },
+    {
+      "header": "Referrer-Policy",
+      "value": "strict-origin-when-cross-origin",
+      "description": "Control de información de referrer"
+    },
+    {
+      "header": "Permissions-Policy",
+      "value": "camera=(), microphone=(), geolocation=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()",
+      "description": "Control de permisos del navegador"
+    },
+    {
+      "header": "Cache-Control",
+      "value": "max-age=0",
+      "description": "Control de caché para datos sensibles"
+    }
+  ],
+  "disclosure_headers": [
+    {
+      "header": "Server",
+      "value": "Apache",
+      "issue": "Versión del servidor expuesta",
+      "recommendation": "Eliminar o ofuscar el header 'Server'"
+    }
+  ],
+  "cors_issues": [],
+  "cookie_issues": [],
+  "raw_headers": {
+    "Date": "Thu, 05 Nov 2026 16:33:30 GMT",
+    "Server": "Apache",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "X-Frame-Options": "SAMEORIGIN",
+    "Strict-Transport-Security": "max-age=31536000",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=()",
+    "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self'; frame-src 'none'; frame-ancestors 'self'; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests",
+    "Upgrade": "h2,h2c",
+    "Connection": "Upgrade, close",
+    "Last-Modified": "Thu, 05 Nov 2026 00:26:02 GMT",
+    "ETag": "\"64e1663-4eea-65f7c8a59fa80\"",
+    "Accept-Ranges": "bytes",
+    "Content-Length": "20202",
+    "Cache-Control": "max-age=0",
+    "Expires": "Thu, 05 Nov 2026 16:33:30 GMT",
+    "Vary": "Accept-Encoding",
+    "Content-Type": "text/html; charset=UTF-8"
+  },
+  "risk_score": 5,
+  "risk_level": "LOW"
+}

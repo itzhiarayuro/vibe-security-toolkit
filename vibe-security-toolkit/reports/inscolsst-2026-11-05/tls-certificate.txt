@@ -1,0 +1,6 @@
+subject=CN = mail.inscolsst.com
+issuer=C = US, O = Let's Encrypt, CN = YR1
+notBefore=Oct 11 13:28:20 2026 GMT
+notAfter=Jan  9 13:28:19 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:cpanel.inscolsst.com, DNS:inscolsst.com, DNS:mail.inscolsst.com, DNS:webdisk.inscolsst.com, DNS:www.inscolsst.com
