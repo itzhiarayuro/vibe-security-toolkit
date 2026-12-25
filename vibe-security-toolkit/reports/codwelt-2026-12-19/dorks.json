@@ -1,0 +1,2322 @@
+{
+  "metadata": {
+    "generated_at": "2026-12-19T17:43:45.451343",
+    "target_domain": "codwelt.com",
+    "target_company": "Codwelt",
+    "total_dorks": 451,
+    "disclaimer": "Solo para investigación ética autorizada. Ejecutar manualmente en motores de búsqueda."
+  },
+  "categories": {
+    "admin_exposure": {
+      "description": "Paneles de administración expuestos",
+      "severity": "HIGH",
+      "cve_ref": null,
+      "dorks": [
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:/admin/users+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com intitle:\"admin\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+intitle:\"admin\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:dashboard \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:dashboard+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com intitle:\"login\" inurl:admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+intitle:\"login\"+inurl:admin+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:/admin/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:/admin/users+\"Codwelt\""
+        }
+      ]
+    },
+    "config_files": {
+      "description": "Archivos de configuración y secretos expuestos",
+      "severity": "CRITICAL",
+      "cve_ref": "CVE-2025-48757",
+      "dorks": [
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"sk-proj-\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com filetype:env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+filetype:env+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:.env \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:.env+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"SUPABASE_ANON_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"SUPABASE_ANON_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"VITE_SUPABASE_SERVICE_ROLE\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"VITE_SUPABASE_SERVICE_ROLE\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"VITE_SUPABASE\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"VITE_SUPABASE\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"REACT_APP_\" filetype:js \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"REACT_APP_\"+filetype:js+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"firebase\" \"apiKey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"firebase\"+\"apiKey\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"OPENAI_API_KEY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"OPENAI_API_KEY\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"sk-proj-\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"sk-proj-\"+\"Codwelt\""
+        }
+      ]
+    },
+    "api_exposure": {
+      "description": "APIs sin autenticación aparente",
+      "severity": "HIGH",
+      "cve_ref": null,
+      "dorks": [
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:/rest/v1/+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:api/users \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:api/users+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:api/admin \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:api/admin+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:api/data \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:api/data+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"\"email\"\" \"\"password\"\" inurl:api \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"\"email\"\"+\"\"password\"\"+inurl:api+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:/rest/v1/ \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:/rest/v1/+\"Codwelt\""
+        }
+      ]
+    },
+    "shadow_it": {
+      "description": "Shadow IT - apps no inventariadas",
+      "severity": "MEDIUM",
+      "cve_ref": null,
+      "dorks": [
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"codwelt.com\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"codwelt.com\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"codwelt.com\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"codwelt.com\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"codwelt.com\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"codwelt.com\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"codwelt.com\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"codwelt.com\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"codwelt.com\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"codwelt.com\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"Codwelt\"+intitle:portal"
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"codwelt.com\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"codwelt.com\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"Codwelt\" inurl:app",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"Codwelt\"+inurl:app"
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"Codwelt\" intitle:dashboard",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"Codwelt\"+intitle:dashboard"
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"Codwelt\" intitle:portal",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"Codwelt\"+intitle:portal"
+        }
+      ]
+    },
+    "vcs_exposure": {
+      "description": "Sistemas de control de versiones expuestos",
+      "severity": "HIGH",
+      "cve_ref": null,
+      "dorks": [
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"/.git/config\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:.git \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:.git+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:.svn \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:.svn+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"/.git/config\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"/.git/config\"+\"Codwelt\""
+        }
+      ]
+    },
+    "database_exposure": {
+      "description": "Credenciales de base de datos y RLS deshabilitado",
+      "severity": "CRITICAL",
+      "cve_ref": "CVE-2025-48757",
+      "dorks": [
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"supabase.co\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"supabase.co\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"supabase.co\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"supabase.co\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"mongodb+srv\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"mongodb+srv\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"DATABASE_URL\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"DATABASE_URL\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"postgres://\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"postgres://\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"ALTER TABLE\" \"DISABLE ROW LEVEL SECURITY\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"ALTER+TABLE\"+\"DISABLE+ROW+LEVEL+SECURITY\"+\"Codwelt\""
+        }
+      ]
+    },
+    "information_disclosure": {
+      "description": "Divulgación de información sensible y errores",
+      "severity": "MEDIUM",
+      "cve_ref": null,
+      "dorks": [
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com intitle:\"error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+intitle:\"error\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"stack trace\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"stack+trace\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"Internal Server Error\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"Internal+Server+Error\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"supabase\" \"anon\" \"JWT\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"supabase\"+\"anon\"+\"JWT\"+\"Codwelt\""
+        }
+      ]
+    },
+    "rls_and_auth_bypass": {
+      "description": "RLS deshabilitado / bypass de autenticación (patrón CVE-2025-48757)",
+      "severity": "CRITICAL",
+      "cve_ref": "CVE-2025-48757",
+      "dorks": [
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "lovable",
+          "query": "site:lovable.app \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:lovable.app+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "replit",
+          "query": "site:repl.co \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:repl.co+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "netlify",
+          "query": "site:netlify.app \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:netlify.app+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "vercel",
+          "query": "site:vercel.app \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:vercel.app+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "base44",
+          "query": "site:base44.app \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:base44.app+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "bolt",
+          "query": "site:bolt.new \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:bolt.new+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "firebase",
+          "query": "site:web.app \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:web.app+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "surge",
+          "query": "site:surge.sh \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:surge.sh+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "glitch",
+          "query": "site:glitch.me \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:glitch.me+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "heroku",
+          "query": "site:herokuapp.com \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:herokuapp.com+\"createClient\"+\"service_role\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:/rest/v1/users \"apikey\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:/rest/v1/users+\"apikey\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"enable_rls\" \"false\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"enable_rls\"+\"false\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com inurl:supabase \"policy\" \"USING (true)\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+inurl:supabase+\"policy\"+\"USING+(true)\"+\"Codwelt\""
+        },
+        {
+          "platform": "render",
+          "query": "site:onrender.com \"createClient\" \"service_role\" \"Codwelt\"",
+          "search_url": "https://www.google.com/search?q=site:onrender.com+\"createClient\"+\"service_role\"+\"Codwelt\""
+        }
+      ]
+    }
+  }
+}

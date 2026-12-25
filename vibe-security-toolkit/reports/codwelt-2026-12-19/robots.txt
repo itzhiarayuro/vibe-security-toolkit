@@ -1,0 +1,20 @@
+# ==================================================
+# Codwelt SAS - robots.txt
+# https://codwelt.com/
+# SEO, GEO y AEO
+# ==================================================
+
+User-agent: *
+
+# Áreas administrativas de WordPress
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /wp-login.php
+Disallow: /xmlrpc.php
+
+# Archivos informativos para sistemas de IA
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+# Sitemap principal generado por Rank Math
+Sitemap: https://codwelt.com/sitemap_index.xml

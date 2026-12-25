@@ -1,0 +1,20 @@
+HTTP/2 200 
+date: Sat, 19 Dec 2026 22:44:29 GMT
+content-type: text/html; charset=UTF-8
+x-powered-by: PHP/8.4.29
+cache-control: public, max-age=3600, s-maxage=3600
+expires: Wed, 11 Jan 1984 05:00:00 GMT
+vary: Accept-Encoding,User-Agent
+x-seraph-accel-cache: 2.32.1; state=cache; date="2026-12-19 12:08:32"; dscFile="/s/m/v/cmn/c/0/s/@/s/@/o/@d.html.dat"; encoding="gzip"; recompress=false; compressedEncoding="gzip"; size=920049; sizeRaw=103161; parts=78;
+server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+speculation-rules: "/cdn-cgi/speculation"
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=5TaOhaBOxY3bUfeN8fOr0UlfNyMkDS4MstUMkZrBMWIWxoxP5kPw3jxmZz7G44kpZud1EJ2%2B9ZoJ9jtLVw2UhCIVryeR%2B1k%2FvOTYzEIudkSOrLDgBw5sy%2Baeo6%2FnbA%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6c9eea04d1cfc4a-MIA
+

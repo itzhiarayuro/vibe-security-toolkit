@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evaluación Pasiva de Seguridad — codwelt.com (2026-12-19)</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #111c33;
+      --card: #16223d;
+      --border: #263659;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --high: #f87171;
+      --med: #fbbf24;
+      --low: #34d399;
+      --info: #60a5fa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+    .container { max-width: 1040px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, #16223d, #0f172a);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { margin: 0 0 0.5rem; font-size: 1.7rem; color: #fff; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 0.4rem; }
+    h3 { margin: 0 0 0.4rem; font-size: 1.05rem; color: #fff; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 0.92rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.9rem;
+      margin: 1.25rem 0;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+    .stat .label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .stat .value { font-size: 1.35rem; font-weight: 700; margin-top: 0.25rem; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .b-high { background: rgba(248,113,113,0.16); color: var(--high); border: 1px solid rgba(248,113,113,0.4); }
+    .b-med { background: rgba(251,191,36,0.16); color: var(--med); border: 1px solid rgba(251,191,36,0.4); }
+    .b-low { background: rgba(52,211,153,0.16); color: var(--low); border: 1px solid rgba(52,211,153,0.4); }
+    .b-info { background: rgba(96,165,250,0.16); color: var(--info); border: 1px solid rgba(96,165,250,0.4); }
+    .finding {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.2rem 1.35rem;
+      margin-bottom: 1rem;
+    }
+    .finding-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.6rem;
+    }
+    code, pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86rem;
+    }
+    code {
+      background: #0b1222;
+      padding: 0.12rem 0.35rem;
+      border-radius: 5px;
+      color: #bae6fd;
+    }
+    pre {
+      background: #0b1222;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.85rem;
+      overflow-x: auto;
+      color: #cbd5e1;
+      margin: 0.5rem 0;
+    }
+    table { width: 100%; border-collapse: collapse; margin: 0.8rem 0; font-size: 0.92rem; }
+    th, td { border: 1px solid var(--border); padding: 0.55rem 0.7rem; text-align: left; }
+    th { background: #16223d; color: #fff; }
+    .ok { color: var(--low); font-weight: 600; }
+    .warn { color: var(--med); font-weight: 600; }
+    .bad { color: var(--high); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge b-info">Evaluación Pasiva No Destructiva</span>
+      <h1>Informe Técnico y Recomendaciones — codwelt.com</h1>
+      <p class="muted">
+        Objetivo: <code>https://codwelt.com/</code> &middot; Fecha: <strong>2026-12-19</strong> &middot;
+        Herramienta base: <code>vibe-security-toolkit</code>
+      </p>
+      <div class="grid">
+        <div class="stat">
+          <div class="label">Score Heurístico Cabeceras</div>
+          <div class="value" style="color: var(--med);">MEDIUM (35 / 100)</div>
+        </div>
+        <div class="stat">
+          <div class="label">Vulnerabilidades Explotadas</div>
+          <div class="value" style="color: var(--low);">0 (Alcance Pasivo)</div>
+        </div>
+        <div class="stat">
+          <div class="label">Peso HTML Portada</div>
+          <div class="value" style="color: var(--med);">920 KB (159 data URIs)</div>
+        </div>
+        <div class="stat">
+          <div class="label">Scripts con SRI</div>
+          <div class="value" style="color: var(--high);">0 de 36</div>
+        </div>
+      </div>
+    </header>
+
+    <h2>1. Resumen Ejecutivo y Distinción de Hallazgos</h2>
+    <p>
+      Esta evaluación inspeccionó únicamente la superficie pública de <code>https://codwelt.com/</code>
+      sin realizar explotación, fuerza bruta, fuzzing agresivo ni acceso a rutas autenticadas.
+      <strong>No se confirmaron vulnerabilidades explotables</strong> dentro del alcance pasivo; sin embargo,
+      se identificaron <strong>riesgos potenciales</strong> relevantes en cabeceras de seguridad, cadena de suministro
+      frontend, políticas de correo (DMARC/SPF) y una sobrecarga significativa de recursos, scripts y metadatos
+      expuestos en la portada ("basura" técnica que amplía la superficie de ataque y degrada mantenibilidad).
+    </p>
+
+    <table>
+      <thead>
+        <tr><th>Categoría</th><th>Cantidad</th><th>Significado</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Vulnerabilidades confirmadas</strong></td><td>0</td><td>No se ejecutaron pruebas destructivas ni explotación.</td></tr>
+        <tr><td><strong>Riesgos potenciales</strong></td><td>5</td><td>Configuraciones débiles o dependencias externas que aumentan exposición ante ataques reales.</td></tr>
+        <tr><td><strong>Observaciones técnicas</strong></td><td>3</td><td>Divulgación de información, sobrecarga de HTML y ausencia de canales de divulgación responsable.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>2. Hallazgos Detallados</h2>
+
+    <div class="finding">
+      <div class="finding-head">
+        <h3>COD-01 &middot; Cabeceras de seguridad HTTP faltantes y CSP mínima</h3>
+        <span><span class="badge b-high">Prioridad Alta</span> <span class="badge b-med">Riesgo Potencial</span></span>
+      </div>
+      <p><strong>Evidencia:</strong> <code>header_analyzer.py</code> obtuvo score <code>35/100 (MEDIUM)</code>. Faltan
+      <code>Strict-Transport-Security</code>, <code>X-Frame-Options</code>, <code>X-Content-Type-Options</code>,
+      <code>Referrer-Policy</code> y <code>Permissions-Policy</code>. La cabecera
+      <code>Content-Security-Policy</code> presente contiene únicamente <code>upgrade-insecure-requests</code>.</p>
+      <p><strong>Impacto:</strong> Mayor exposición a clickjacking, MIME sniffing, fuga de URLs en <code>Referer</code>
+      y ejecución de scripts no autorizados en caso de XSS (al no existir <code>script-src</code> ni <code>default-src</code>).</p>
+      <p><strong>Recomendación:</strong> Configurar en Cloudflare (Transform Rules) o LiteSpeed/WordPress:</p>
+<pre>Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=()</pre>
+      <p class="muted">Acompañar con una <code>Content-Security-Policy</code> gradual (empezando en modo <code>Report-Only</code>) que incluya <code>frame-ancestors 'self'</code>.</p>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <h3>COD-02 &middot; Scripts externos sin Subresource Integrity (SRI), versión sin fijar y carga desde GitHub Raw</h3>
+        <span><span class="badge b-high">Prioridad Alta</span> <span class="badge b-med">Riesgo Potencial</span></span>
+      </div>
+      <p><strong>Evidencia:</strong> En <code>homepage.html</code> hay <strong>36 scripts externos</strong> y <strong>103 etiquetas <code>&lt;link&gt;</code></strong>; <strong>0</strong> utilizan atributo <code>integrity=</code>. Además:</p>
+      <ul>
+        <li><code>https://raw.githubusercontent.com/igorescobar/jQuery-Mask-Plugin/bfd14b5dc61b239a69458242b0c7014f1c17b8a9/dist/jquery.mask.min.js?ver=3.2</code> se carga directamente desde <code>raw.githubusercontent.com</code>.</li>
+        <li><code>https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js?ver=7.2</code> apunta a una ruta sin versión fija de paquete (<code>axios@x.y.z</code>).</li>
+        <li>Se cargan <code>intlTelInput.min.js</code> (jsDelivr) y <code>cdn.trustindex.io/loader.js</code> sin SRI.</li>
+      </ul>
+      <p><strong>Impacto:</strong> Si un CDN, repositorio externo o versión flotante se ve comprometido, puede inyectar código JavaScript arbitrario en el navegador de los visitantes (ataque tipo Magecart/Supply Chain).</p>
+      <p><strong>Recomendación:</strong> Descargar y servir <code>jquery.mask.min.js</code>, <code>axios</code> y <code>intlTelInput</code> localmente desde el propio dominio (o fijar versiones exactas + añadir <code>integrity="sha384-..."</code> y <code>crossorigin="anonymous"</code>).</p>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <h3>COD-03 &middot; Política DMARC en modo monitoreo (<code>p=none</code>) y SPF suave (<code>~all</code>)</h3>
+        <span><span class="badge b-high">Prioridad Alta</span> <span class="badge b-med">Riesgo Potencial</span></span>
+      </div>
+      <p><strong>Evidencia:</strong> Registros DNS públicos consultados vía DoH:</p>
+<pre>_dmarc.codwelt.com TXT: "v=DMARC1;p=none;rua=mailto:admin@codwelt.com;ruf=mailto:admin@codwelt.com"
+codwelt.com TXT (SPF):  "v=spf1 include:_spf.mail.hostinger.com include:_spf.google.com ~all"</pre>
+      <p><strong>Impacto:</strong> Con <code>p=none</code>, los servidores receptores no rechazan ni envían a cuarentena correos falsificados que suplanten a <code>@codwelt.com</code> (riesgo de phishing a clientes o proveedores).</p>
+      <p><strong>Recomendación:</strong> Revisar los reportes RUA recibidos en <code>admin@codwelt.com</code>, confirmar que Hostinger y Google Workspace envían con DKIM/SPF alineados y migrar progresivamente a <code>p=quarantine; pct=100</code> y luego <code>p=reject</code>, junto con <code>-all</code> en SPF cuando corresponda.</p>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <h3>COD-04 &middot; Hotlinking de dominio ajeno y consulta Geo-IP externa en carga</h3>
+        <span><span class="badge b-med">Prioridad Media</span> <span class="badge b-med">Riesgo Potencial</span></span>
+      </div>
+      <p><strong>Evidencia:</strong></p>
+      <ul>
+        <li>El CSS inline de <code>#wpp-fix .form-wpp</code> referencia una imagen externa ajena: <code>https://www.davidsonsilva.com.br/wp-content/uploads/2023/04/load.gif</code>.</li>
+        <li>La configuración inline <code>codiIntlTel</code> consulta <code>https://extreme-ip-lookup.com/json/</code> desde el navegador del usuario.</li>
+      </ul>
+      <p><strong>Impacto:</strong> Dependencia de disponibilidad/control de un tercero no relacionado (<code>davidsonsilva.com.br</code>), fuga potencial de metadatos de navegación vía <code>Referer</code> y dependencia de un servicio externo de geolocalización por IP sin control directo.</p>
+      <p><strong>Recomendación:</strong> Reemplazar <code>load.gif</code> por un recurso propio o CSS puro, y usar la cabecera <code>CF-IPCountry</code> de Cloudflare (ya presente en la arquitectura) en lugar de consultar <code>extreme-ip-lookup.com</code> desde el cliente.</p>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <h3>COD-05 &middot; Divulgación de stack, versión PHP y rutas internas de caché</h3>
+        <span><span class="badge b-med">Prioridad Media</span> <span class="badge b-info">Observación</span></span>
+      </div>
+      <p><strong>Evidencia:</strong> Cabeceras HTTP observadas:</p>
+<pre>x-powered-by: PHP/8.4.29
+platform: hostinger
+panel: hpanel
+x-turbo-charged-by: LiteSpeed
+x-seraph-accel-cache: 2.32.1; state=cache; ... dscFile="/s/m/v/cmn/c/0/s/@/s/@/o/@d.html.dat"; ... parts=78;</pre>
+      <p><strong>Impacto:</strong> Facilita el reconocimiento automatizado de versiones exactas de PHP y del plugin Seraphinite Accelerator (<code>2.32.1</code>), además de estructura interna de caché.</p>
+      <p><strong>Recomendación:</strong> Desactivar <code>expose_php = Off</code> en PHP/hPanel y deshabilitar las cabeceras de diagnóstico de Seraphinite Accelerator en producción.</p>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <h3>COD-06 &middot; Inventario de 544 rutas en <code>/wp-json/</code> y metadatos de plugins</h3>
+        <span><span class="badge b-med">Prioridad Media</span> <span class="badge b-info">Observación</span></span>
+      </div>
+      <p><strong>Evidencia:</strong> <code>/wp-json/</code> devuelve HTTP 200 (520 KB) exponiendo 33 namespaces y 544 rutas, incluyendo <code>elementor-mcp-composer/v1.0.22</code>, <code>mcp</code>, <code>codi/v1/peticiones</code>, <code>codi-wp/v1</code>, <code>codi/v2</code>, <code>wp-site-health/v1</code>, <code>wp-mail-smtp/setup-wizard/v1</code> y <code>rankmath/v1/setupWizard</code>. En el HTML se exponen <code>WordPress 7.2</code>, <code>Elementor 4.4.3</code>, <code>Site Kit 1.194.0</code> y <code>Contact Form 7 6.2.6</code>. <span class="ok">Aspecto positivo:</span> <code>/wp-json/wp/v2/users</code> está bloqueado con <code>403 Forbidden</code>.</p>
+      <p><strong>Recomendación:</strong> Mantener la restricción de usuarios, retirar las etiquetas <code>&lt;meta name="generator"&gt;</code> y restringir acceso anónimo a namespaces administrativos/de asistente (<code>setupWizard</code>, <code>wp-site-health</code>, <code>elementor-mcp-composer</code>, <code>mcp</code>) si no requieren acceso público.</p>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <h3>COD-07 &middot; Sobrecarga de HTML ("basura" técnica) en portada</h3>
+        <span><span class="badge b-med">Prioridad Media</span> <span class="badge b-info">Observación</span></span>
+      </div>
+      <p><strong>Evidencia:</strong> El documento HTML inicial mide <strong>919.936 bytes (~920 KB)</strong>:</p>
+      <ul>
+        <li><strong>159 <code>data:</code> URIs</strong> embebidas: <strong>363.517 bytes</strong>.</li>
+        <li><strong>66 bloques <code>&lt;style&gt;</code> inline</strong>: <strong>217.217 bytes</strong>.</li>
+        <li><strong>39 bloques <code>&lt;script&gt;</code> inline</strong>: <strong>91.402 bytes</strong> (incluyendo definición duplicada de <code>var codiIntlTel</code>).</li>
+        <li><strong>3 etiquetas de medición</strong> de Google Site Kit (<code>GT-MBT59G5S</code>, <code>AW-633322659</code>, <code>GTM-NZ6KM3G</code>) cuando GTM ya puede centralizarlas.</li>
+      </ul>
+      <p><strong>Recomendación:</strong> Consolidar scripts y estilos, eliminar bloques/plugins residuales en portada, mover imágenes/SVGs inline excesivos a caché estática y centralizar las etiquetas de medición dentro de un único contenedor GTM.</p>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <h3>COD-08 &middot; Ausencia de <code>/.well-known/security.txt</code> y TXT DNS antiguos</h3>
+        <span><span class="badge b-low">Prioridad Baja</span> <span class="badge b-info">Observación</span></span>
+      </div>
+      <p><strong>Evidencia:</strong> <code>https://codwelt.com/.well-known/security.txt</code> devuelve HTTP 404. En DNS existen múltiples registros TXT de verificación (2 de Google, 2 de TikTok, Pinterest, Yandex, OpenAI).</p>
+      <p><strong>Recomendación:</strong> Publicar <code>/.well-known/security.txt</code> (RFC 9116) con contacto de seguridad y fecha de expiración, y depurar tokens TXT de verificación que ya no estén en uso.</p>
+    </div>
+
+    <h2>3. Controles Positivos Verificados</h2>
+    <ul>
+      <li class="ok">Redirección HTTP &rarr; HTTPS activa (<code>301 Moved Permanently</code> a <code>https://codwelt.com/</code>).</li>
+      <li class="ok">TLS 1.2 y TLS 1.3 activos con certificado válido emitido por Google Trust Services (<code>WE1</code>, vigente 2026-12-05 a 2027-03-05).</li>
+      <li class="ok">Enumeración de usuarios en REST API bloqueada (<code>/wp-json/wp/v2/users</code> &rarr; <code>403 Forbidden</code>).</li>
+      <li class="ok">0 secretos expuestos detectados por <code>ci_secret_check.py</code> dentro del HTML de portada.</li>
+      <li class="ok">Registros CAA configurados para restringir autoridades certificadoras autorizadas.</li>
+    </ul>
+
+    <h2>4. Alcance, Metodología y Limitaciones</h2>
+    <p class="muted">
+      Evaluación ejecutada el 2026-12-19 con <code>vibe-security-toolkit</code>. Se generaron además
+      451 dorks OSINT (<code>dorks.json</code>) y 44 dorks de GitHub Code Search (<code>github_secrets_dorks.json</code>)
+      para revisión manual autorizada por el propietario. Esta evaluación no sustituye una auditoría de caja blanca,
+      pruebas autenticadas sobre <code>codi.codwelt.com</code> / <code>toolsbox.codwelt.com</code> ni un pentest intrusivo.
+    </p>
+  </div>
+</body>
+</html>

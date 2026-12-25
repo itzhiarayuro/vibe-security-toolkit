@@ -1,0 +1,33 @@
+HTTP/1.1 301 Moved Permanently
+Date: Sat, 19 Dec 2026 22:44:29 GMT
+Content-Type: text/html; charset=UTF-8
+Connection: keep-alive
+Location: https://codwelt.com/
+Speculation-Rules: "/cdn-cgi/speculation"
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=hGl0szNHtrY4Y00vtUtTJ5URcNWT%2FDQwrSTTHo9nr09GGa6QR7%2FJEUrmQx0duZAubIbfV1yTkJIPHTgGf8OrgH3rNwJuBCZnorQZggsyWnyOFg64sQGNrCSX8Zk8pA%3D%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6c9eea728a367e4-MIA
+alt-svc: h3=":443"; ma=86400
+
+HTTP/2 200 
+date: Sat, 19 Dec 2026 22:44:30 GMT
+content-type: text/html; charset=UTF-8
+x-powered-by: PHP/8.4.29
+cf-edge-cache: cache,platform=wordpress
+link: <https://codwelt.com/wp-json/>; rel="https://api.w.org/"
+link: <https://codwelt.com/wp-json/wp/v2/pages/393>; rel="alternate"; title="JSON"; type="application/json"
+link: <https://codwelt.com/>; rel=shortlink
+server: cloudflare
+platform: hostinger
+panel: hpanel
+content-security-policy: upgrade-insecure-requests
+vary: User-Agent
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+speculation-rules: "/cdn-cgi/speculation"
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=fJ%2Fm8GkLYjvOfUK76UVDAmB%2Bs9EI83cf%2Fehdf%2Ff%2B9vIeV3ZSIkjAo1KnmuMKyLlmYPoOuUO43J6HZ2XF4VKfIS0Yo9LaNhHRjRamcGgoZBSzoLi9m82kYJl9naTIaw%3D%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+cf-ray: a6c9eea8df58b189-MIA
+

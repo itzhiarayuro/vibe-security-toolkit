@@ -1,0 +1,79 @@
+======================================================================
+EMAIL 1: NOTIFICACIÓN INICIAL
+======================================================================
+Asunto: [Responsible Disclosure] Vulnerabilidades de seguridad identificadas — Codwelt
+
+Estimado/a equipo de seguridad de Codwelt,
+
+Mi nombre es Investigador Demo y me dedico a la investigación de seguridad de aplicaciones web,
+con foco en aplicaciones generadas mediante herramientas de Inteligencia Artificial (Vibe Coding).
+
+Durante una investigación pasiva de OSINT y análisis de información pública, he identificado
+3 hallazgo(s) de seguridad en su aplicación https://codwelt.com/ que podrían representar
+un riesgo para sus usuarios y datos.
+
+HALLAZGOS IDENTIFICADOS
+
+1. [CRITICAL] RLS Deshabilitado en Supabase
+2. [MEDIUM] CORS Wildcard en API
+3. [LOW] Headers de Seguridad Ausentes
+
+METODOLOGÍA
+La investigación se realizó de forma exclusivamente pasiva, analizando únicamente información
+públicamente accesible. No se realizaron ataques, no se accedió a datos reales de usuarios,
+y no se modificó ningún sistema.
+
+ACCIÓN REQUERIDA
+Le solicito amablemente:
+1. Confirmar recepción de este reporte en un plazo de 5 días hábiles
+2. Proporcionar una estimación del tiempo de remediación
+3. Notificarme cuando las vulnerabilidades hayan sido corregidas
+
+CRONOGRAMA DE DIVULGACIÓN
+Siguiendo las mejores prácticas de Responsible Disclosure (RFC 9116):
+- Día 0 (hoy): Notificación inicial
+- Día 7: Seguimiento si no hay respuesta
+- Día 90: Posible divulgación pública coordinada
+
+Adjunto encontrará el reporte técnico completo con detalles, pasos de reproducción
+y recomendaciones de remediación específicas.
+
+No busco recompensa económica. Mi único objetivo es mejorar la seguridad de su plataforma
+y proteger a sus usuarios.
+
+Quedo a su disposición para cualquier consulta técnica adicional.
+
+Atentamente,
+Investigador Demo
+researcher@example.com
+19/12/2026
+
+---
+POLÍTICA DE SEGURIDAD
+Si su organización dispone de una política de seguridad (security.txt o similar),
+por favor indíqueme el canal preferido para este tipo de comunicaciones.
+
+PGP: Si desea comunicación cifrada, por favor proporcione su clave pública.
+
+======================================================================
+EMAIL 2: SEGUIMIENTO (Día 7 sin respuesta)
+======================================================================
+Asunto: [SEGUIMIENTO] Responsible Disclosure — Codwelt — VCT-20260810-1234
+
+Estimado/a equipo de seguridad de Codwelt,
+
+El 19/12/2026 les envié un reporte de Responsible Disclosure identificando
+3 vulnerabilidad(es) de seguridad en https://codwelt.com/.
+
+Han transcurrido 7 días sin recibir confirmación de recepción.
+
+Les escribo para:
+1. Confirmar que recibieron el reporte inicial
+2. Solicitar una actualización del estado de remediación
+3. Recordar el cronograma de divulgación (Día 90: 19/03/2027)
+
+Si el email anterior no llegó correctamente, puedo reenviar el reporte completo.
+
+Atentamente,
+Investigador Demo
+researcher@example.com

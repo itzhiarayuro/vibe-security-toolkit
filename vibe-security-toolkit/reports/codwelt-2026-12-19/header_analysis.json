@@ -1,0 +1,96 @@
+{
+  "url": "https://codwelt.com/",
+  "timestamp": "2026-12-19T17:44:05.601432",
+  "status_code": 200,
+  "error": null,
+  "missing_security_headers": [
+    {
+      "header": "Strict-Transport-Security",
+      "description": "HTTP Strict Transport Security (HSTS)",
+      "severity": "MEDIUM",
+      "recommendation": "Añadir: Strict-Transport-Security: max-age=31536000; includeSubDomains",
+      "cwe": "CWE-319"
+    },
+    {
+      "header": "X-Frame-Options",
+      "description": "Protección contra Clickjacking",
+      "severity": "MEDIUM",
+      "recommendation": "Añadir: X-Frame-Options: DENY o SAMEORIGIN",
+      "cwe": "CWE-1021"
+    },
+    {
+      "header": "X-Content-Type-Options",
+      "description": "Prevención de MIME sniffing",
+      "severity": "LOW",
+      "recommendation": "Añadir: X-Content-Type-Options: nosniff",
+      "cwe": "CWE-430"
+    },
+    {
+      "header": "Referrer-Policy",
+      "description": "Control de información de referrer",
+      "severity": "LOW",
+      "recommendation": "Añadir: Referrer-Policy: strict-origin-when-cross-origin",
+      "cwe": "CWE-200"
+    },
+    {
+      "header": "Permissions-Policy",
+      "description": "Control de permisos del navegador",
+      "severity": "LOW",
+      "recommendation": "Configurar Permissions-Policy para limitar APIs del navegador",
+      "cwe": "CWE-693"
+    }
+  ],
+  "present_security_headers": [
+    {
+      "header": "Content-Security-Policy",
+      "value": "upgrade-insecure-requests",
+      "description": "Content Security Policy (CSP)"
+    },
+    {
+      "header": "Cache-Control",
+      "value": "public, max-age=3600, s-maxage=3600",
+      "description": "Control de caché para datos sensibles"
+    }
+  ],
+  "disclosure_headers": [
+    {
+      "header": "Server",
+      "value": "cloudflare",
+      "issue": "Versión del servidor expuesta",
+      "recommendation": "Eliminar o ofuscar el header 'Server'"
+    },
+    {
+      "header": "X-Powered-By",
+      "value": "PHP/8.4.29",
+      "issue": "Tecnología del backend expuesta",
+      "recommendation": "Eliminar o ofuscar el header 'X-Powered-By'"
+    }
+  ],
+  "cors_issues": [],
+  "cookie_issues": [],
+  "raw_headers": {
+    "Date": "Sat, 19 Dec 2026 22:44:08 GMT",
+    "Content-Type": "text/html; charset=UTF-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "close",
+    "x-powered-by": "PHP/8.4.29",
+    "Cache-Control": "public, max-age=3600, s-maxage=3600",
+    "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+    "vary": "Accept-Encoding,User-Agent",
+    "x-seraph-accel-cache": "2.32.1; state=cache; date=\"2026-12-19 12:08:32\"; dscFile=\"/s/m/v/cmn/c/0/s/@/s/@/o/@d.html.dat\"; encoding=\"gzip\"; recompress=false; compressedEncoding=\"gzip\"; size=920049; sizeRaw=103161; parts=78;",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "platform": "hostinger",
+    "panel": "hpanel",
+    "content-security-policy": "upgrade-insecure-requests",
+    "alt-svc": "h3=\":443\"; ma=86400",
+    "x-turbo-charged-by": "LiteSpeed",
+    "cf-cache-status": "DYNAMIC",
+    "Speculation-Rules": "\"/cdn-cgi/speculation\"",
+    "Server-Timing": "cfCacheStatus;desc=\"DYNAMIC\"",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ZbiXFHzTY1nlr%2BaAbIXW7QQAMY7IQjEEevjdfTP%2Bgn9BtI4Kk9woHAD8C9oyxZRc0xd1wbGC2P9LUdHU8TFpGv5lym%2FErWCAJ5%2FSRHJxZJNqIRXB3EWHKWlQDacdmA%3D%3D\"}]}",
+    "CF-RAY": "a6c9ee1b3df4187a-MIA"
+  },
+  "risk_score": 35,
+  "risk_level": "MEDIUM"
+}
